@@ -1,7 +1,7 @@
 ```
 Author: perlarses
-Branch: example-task
-Commit: b61b8da52063d427fb7d5015261abc92afdcdbab
+Branch: homework_1
+Commit: 36213fcdbca1cab92338ca50932c1c7908affc06
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
